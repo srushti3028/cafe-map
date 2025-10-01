@@ -1,0 +1,35 @@
+{
+  "cafes": [
+    { 
+      "name": "Central Cafe", 
+      "lat": 40.713, 
+      "lng": -74.006,
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=250&fit=crop"
+    },
+    { 
+      "name": "Riverside Coffee", 
+      "lat": 40.714, 
+      "lng": -74.005,
+      "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=400&h=250&fit=crop"
+    },
+    { 
+      "name": "Metro Espresso", 
+      "lat": 40.715, 
+      "lng": -74.004,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=250&fit=crop"
+    },
+    { 
+      "name": "Green Leaf Cafe", 
+      "lat": 40.716, 
+      "lng": -74.007,
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=250&fit=crop"
+    },
+    { 
+      "name": "Sunrise Coffee", 
+      "lat": 40.717, 
+      "lng": -74.003,
+      "image": "https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=400&h=250&fit=crop"
+    }
+  ]
+}
+
